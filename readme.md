@@ -6,6 +6,13 @@
 
 ### 2026
 
+#### `Time Flies (2025, PC)                     ⭐⭐⭐⭐⭐⭐`
+
+- Visuals/Sound: ⭐⭐
+- Story: ⭐
+- Gameplay: ⭐
+- Engagement: ⭐⭐
+
 #### `Indika (2024, PC)                         ⭐⭐⭐⭐⭐⭐⭐`
 
 - Visuals/Sound: ⭐
