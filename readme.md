@@ -90,9 +90,9 @@
 - Engagement: ⭐⭐
 
 
-#### `Undertale (2015, PC)                      ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐❤️`
+#### `Undertale (2015, PC)                      ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐❤️❤️`
 
-- Visuals/Sound: ⭐⭐
+- Visuals/Sound: ⭐⭐⭐❤️
 - Story: ⭐⭐⭐❤️
 - Gameplay: ⭐⭐
 - Engagement: ⭐⭐⭐
